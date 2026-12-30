@@ -10,7 +10,8 @@ O que o `alpendre.patch` muda, só quando o sistema é o Alpendre OS:
 
 - **Boot**: o mesmo do Pop: systemd-boot (`bootctl install`) e kernelstub, que copia o kernel
   para a partição EFI e grava as opções ("quiet splash", para a tela de boot do Alpendre). A entrada
-  na placa-mãe se chama **"Alpendre OS (Pop)"**. Como no Pop, só dá boot com o **Secure Boot
+  na placa-mãe se chama **"Alpendre OS Estrelas"** (até o alpendre6, "Alpendre OS (Pop)"; trocado em 30/12/2026, no alpendre7,
+  para não levar a marca do Pop). Como no Pop, só dá boot com o **Secure Boot
   desligado** (o systemd-boot não é assinado). Trocado do GRUB em 17/12/2026 (alpendre4).
 - **Repositório do pendrive**: o Pop usa a ISO como repositório de pacotes (`apt-cdrom`); a do
   Alpendre não tem um (os pacotes de boot já vêm instalados), então ele só é ligado e

@@ -14,7 +14,7 @@
     | `UBUNTU_SUITE` resolute (26.04 LTS) + repositório do Pop | `UBUNTU_SUITE` stonking (26.10) | `DEBIAN_SUITE` forky |
     | COSMIC (edição `cosmic`), sem os alpendre-kwin-* e o alpendre-kde-tema | KDE (edição `kde`) | KDE (edição `kde`) |
     | instalador do Pop + `distinst` do Alpendre (`packages/distinst`) | Calamares | Calamares |
-    | `ID=pop`, entrada "Alpendre OS (Pop)" | `ID=ubuntu` | `ID=debian` |
+    | `ID=pop`, entrada "Alpendre OS Estrelas" | `ID=ubuntu` | `ID=debian` |
     | netplan, bloqueio do Snap | netplan, bloqueio do Snap | não existem |
 
   - No fim, diga o que foi aplicado em cada uma e o que não se aplicava (e por quê).
