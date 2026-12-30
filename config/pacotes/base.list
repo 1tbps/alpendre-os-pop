@@ -39,7 +39,7 @@ gpg-agent
 spice-vdagent
 qemu-guest-agent
 language-pack-pt
-# corretor ortográfico (Firefox, LibreOffice)
+# corretor ortográfico
 hunspell-pt-br
 # nomes das pastas pessoais em português (Projetos, Documentos...): no Ubuntu a tradução do xdg-user-dirs fica aqui
 language-pack-gnome-pt
