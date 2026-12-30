@@ -36,7 +36,7 @@ Alpendre OS 26.04 Arco, na sessão ao vivo do pendrive (máquina virtual, 1920×
 |---|---|
 | `config/alpendre.env` | versão, codinome, base do Ubuntu e repositório do Pop (o único lugar a mudar a cada lançamento) |
 | `config/pacotes/` | listas de pacotes comuns a todas as edições: o que instalar e o que remover |
-| `config/includes/etc/apt/` | repositórios do Sublime, Chrome e Firefox, e bloqueio do Snap |
+| `config/includes/etc/apt/` | repositórios do Sublime, Brave e Firefox, e bloqueio do Snap |
 | `config/hooks/` | scripts comuns rodados dentro do sistema durante o build, em ordem numérica |
 | `config/edicoes/<edição>/` | o que é de cada área de trabalho (hoje só `cosmic`): `edicao.env`, `pacotes.list`, `alpendre.list`, `includes/` e `hooks/` (rodados depois dos comuns) |
 | `config/includes/` | arquivos copiados como estão para dentro do sistema |

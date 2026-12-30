@@ -6,7 +6,7 @@
 # --ozone-platform=x11; as atualizações dos programas não desfazem. Roda na montagem da ISO
 # e depois de cada apt (/etc/apt/apt.conf.d/90alpendre-apps-x11), então vale também para os
 # programas instalados depois (ex.: o app do Claude). Pode rodar à mão: sudo /usr/lib/alpendre/apps-x11
-LISTA="/usr/bin/google-chrome-stable /usr/bin/claude-desktop /usr/bin/code /usr/bin/discord"
+LISTA="/usr/bin/brave-browser-stable /usr/bin/google-chrome-stable /usr/bin/claude-desktop /usr/bin/code /usr/bin/discord"
 [ "$(id -u)" = 0 ] || { echo "Rode com sudo." >&2; exit 1; }
 for B in $LISTA; do
   O="$B.alpendre-original"

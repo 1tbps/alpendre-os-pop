@@ -1,6 +1,6 @@
 #!/bin/sh
 # Alpendre OS: ícones da área de trabalho no primeiro login de cada usuário (local ou do AD), como no
-# Alpendre Ubuntu e Debian: pasta do usuário, Chrome e Firefox. A lixeira e os dispositivos montados
+# Alpendre Ubuntu e Debian: pasta do usuário, Brave e Firefox. A lixeira e os dispositivos montados
 # (o "Este computador" do KDE) vêm ligados de fábrica nas opções da área de trabalho do COSMIC
 # (/usr/local/share/cosmic/com.system76.CosmicFiles/v1/desktop).
 marca="${XDG_CONFIG_HOME:-$HOME/.config}/alpendre/area-de-trabalho-pronta"
@@ -11,7 +11,7 @@ dir=$(xdg-user-dir DESKTOP 2>/dev/null)
 mkdir -p "$dir"
 # pasta do usuário: um atalho (link) com o nome da conta, que abre a pasta pessoal
 [ -e "$dir/$(id -un)" ] || ln -s "$HOME" "$dir/$(id -un)"
-for app in google-chrome firefox; do
+for app in brave-browser firefox; do
   [ -f "/usr/share/applications/$app.desktop" ] && cp "/usr/share/applications/$app.desktop" "$dir/" && chmod +x "$dir/$app.desktop"
 done
 # Na sessão ao vivo (pendrive), o atalho do instalador
