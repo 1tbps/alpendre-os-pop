@@ -39,9 +39,9 @@ index 6def488..05c9635 100644
                              "--write-signature".as_ref(),
                              "--label".as_ref(),
 -                            iso_os_release.pretty_name.as_ref(),
-+                            // Alpendre OS: o nome da variante, que não muda nas atualizações
++                            // Alpendre OS: o nome próprio desta versão, que não muda nas atualizações
 +                            if &name == "Alpendre_OS" {
-+                                "Alpendre OS (Pop)".as_ref()
++                                "Alpendre OS Estrelas".as_ref()
 +                            } else {
 +                                iso_os_release.pretty_name.as_ref()
 +                            },

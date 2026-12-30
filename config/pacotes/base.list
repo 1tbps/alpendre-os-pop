@@ -17,7 +17,7 @@ dracut
 # e grava as opções ("quiet splash": tela de boot do Alpendre). Configuração: /etc/kernelstub/configuration
 systemd-boot
 kernelstub
-# entrada "Alpendre OS (Pop)" na placa-mãe (gravada pelo instalador)
+# entrada "Alpendre OS Estrelas" na placa-mãe (gravada pelo instalador)
 efibootmgr
 btrfs-progs
 # initramfs comprimido com zstd (sem ele o update-initramfs avisa "No zstd")
