@@ -12,7 +12,7 @@
 #   cosmic-session, que não está instalado (o pop-gtk-theme vem com o pop-default-settings).
 # - Plano de fundo: a lista mostra a /usr/share/backgrounds. Entram os papéis de parede do
 #   Alpendre (atalhos para o alpendre-papeis-de-parede) e saem os do Pop.
-# - Dock: Brave no lugar do Firefox e sem o botão "Áreas de trabalho". Os arquivos do
+# - Dock: a do Pop (com o Firefox), sem o botão "Áreas de trabalho". Os arquivos do
 #   COSMIC ficam desviados (dpkg-divert), então as atualizações do Pop não os trazem de volta.
 set -e
 
@@ -38,7 +38,7 @@ desviar() {  # desviar <arquivo> <comando sed>
   sed -e "$2" "$1.pop" > "$1"
 }
 d=/usr/share/cosmic/com.system76.CosmicAppList/v1/favorites
-desviar "$d" 's/"firefox"/"brave-browser"/'
+desviar "$d" ''
 [ -e /usr/share/applications/com.system76.CosmicEdit.desktop ] || sed -i '/"com.system76.CosmicEdit"/d' "$d"
 for f in plugins_center plugins_wings; do
   desviar /usr/share/cosmic/com.system76.CosmicPanel.Dock/v1/$f \
