@@ -21,8 +21,8 @@ W=${ALPENDRE_WORK:-/alpendre/build}; CH=$W/chroot; IMG=$W/iso; OUT=${ALPENDRE_OU
 NOME="alpendre-os-${ALPENDRE_VERSION//\~/-}-$EDICAO-amd64"
 BASE=${ALPENDRE_VERSION%%~*}; DEV=""
 case "$ALPENDRE_VERSION" in *~dev*) DEV=" dev ${ALPENDRE_VERSION##*~dev}" ;; esac
-NOME_BONITO="Alpendre OS $BASE $ALPENDRE_CODENAME$DEV"        # ex.: Alpendre OS 26.04 Arco dev 1
-ROTULO="Alpendre OS $BASE $ALPENDRE_CODENAME"
+NOME_BONITO="Alpendre OS $ALPENDRE_CODENAME $BASE$DEV"        # ex.: Alpendre OS Estrelas 26.04 dev 1
+ROTULO="Alpendre OS $ALPENDRE_CODENAME $BASE"
 # rótulo do volume da ISO: o dracut acha o pendrive por ele (root=live:CDLABEL=...), então sem
 # espaços nem pontos
 CDLABEL="ALPENDRE_OS_${BASE//./}"
@@ -242,7 +242,7 @@ cp "$shim" "$IMG/EFI/boot/bootx64.efi"
 cp "$EA/usr/lib/shim/mmx64.efi" "$IMG/EFI/boot/mmx64.efi"
 # gcdx64 = GRUB assinado do Ubuntu para CD/pendrive: acha o disco pelo /.disk/info e lê /boot/grub/grub.cfg
 cp "$EA/usr/lib/grub/x86_64-efi-signed/gcdx64.efi.signed" "$IMG/EFI/boot/grubx64.efi"
-echo "$ROTULO \"${ALPENDRE_CODENAME}\" - amd64 ($(date +%Y%m%d))" > "$IMG/.disk/info"
+echo "$ROTULO - amd64 ($(date +%Y%m%d))" > "$IMG/.disk/info"
 cp "$EA/usr/share/grub/unicode.pf2" "$IMG/boot/grub/"
 # sessão ao vivo pelo dracut, como no Pop 26.04 (o pop-installer-dracut cria o usuário "alpendreos", senha "alpendreos", nome "Alpendre OS", com
 # login automático e abre o instalador)

@@ -5,7 +5,7 @@ nome, os papéis de parede e os componentes do Alpendre. Ao lado do Alpendre bas
 Debian, que são KDE.
 
 - Base: Ubuntu 26.04 LTS "resolute" + repositório do Pop!_OS, só amd64, kernel do Ubuntu. Boot do sistema instalado pelo systemd-boot, como no Pop: precisa do Secure Boot desligado.
-- Versão: número do Ubuntu + codinome de portal famoso (26.04 **Arco**). Em desenvolvimento: `26.04~devN`.
+- Nome e versão: Alpendre OS **Estrelas** + número do Ubuntu (Estrelas 26.04). Em desenvolvimento: `26.04~devN`.
 - COSMIC do Pop (tiling, espaçamento e cantos arredondados de fábrica), com o visual do Pop.
   Papel de parede padrão: a ilha flutuante no espaço, do Alpendre.
 - Instalador do Pop, com o motor (`distinst`) do Alpendre, que instala o systemd-boot como no Pop (`packages/distinst`).
@@ -19,7 +19,7 @@ As decisões completas estão em [`docs/decisoes.md`](docs/decisoes.md).
 
 ## Telas
 
-Alpendre OS 26.04 Arco, na sessão ao vivo do pendrive (máquina virtual, 1920×1080).
+Alpendre OS Estrelas 26.04 (telas de antes da troca do nome, ainda com "Arco"), na sessão ao vivo do pendrive (máquina virtual, 1920×1080).
 
 | | |
 |---|---|
@@ -34,7 +34,7 @@ Alpendre OS 26.04 Arco, na sessão ao vivo do pendrive (máquina virtual, 1920×
 
 | Caminho | Conteúdo |
 |---|---|
-| `config/alpendre.env` | versão, codinome, base do Ubuntu e repositório do Pop (o único lugar a mudar a cada lançamento) |
+| `config/alpendre.env` | versão, nome, base do Ubuntu e repositório do Pop (o único lugar a mudar a cada lançamento) |
 | `config/pacotes/` | listas de pacotes comuns a todas as edições: o que instalar e o que remover |
 | `config/includes/etc/apt/` | repositórios do Sublime e Firefox, e bloqueio do Snap |
 | `config/hooks/` | scripts comuns rodados dentro do sistema durante o build, em ordem numérica |
